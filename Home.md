@@ -1,0 +1,1 @@
+Bem-vindo ao fork da ferramenta Reana-SPL, o qual é utilizado para aplicação de refatorações pelo Grupo 06 da disciplina de Desenvolvimento Avançado de Software do curso de Engenharia de Software na Faculdade do Gama da Universidade de Brasília.
